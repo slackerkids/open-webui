@@ -30,6 +30,12 @@ Personal set-up of Open WebUI + Ollama + SearXNG for local llm and web searches
 
 Additional: In current version there might be some problem with Web Search. To bypass that enable `Bypass Embedding and Retrieval` and `Bypass Web Loader` options
 
+To update:
+1. `docker rm -f open-webui`
+2. `docker pull ghcr.io/open-webui/open-webui:main`
+3. `docker run -d -p 3001:8080 -v open-webui:/app/backend/data --name open-webui --restart always ghcr.io/open-webui/open-webui:main`
+4. `curl -fsSL https://ollama.com/install.sh | sh` 
+
 Docs
 1. `https://docs.openwebui.com/`
 2. `https://docs.searxng.org/`
